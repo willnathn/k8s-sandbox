@@ -1,7 +1,14 @@
-The aim of this repo is to get to grips with kubernetes, probably via k3s.
+The aim of this repo is to get to grips with kubernetes + helm, probably via k3s.
 A win would be
-1. a postgres operated by zalando where we can take backups and potentially even make a read replica
-2. a python application running
-3. tailscale operating on nodes to allow internal websites and systems.
+1. Cloud Native PG + OpenEBS PV ZFS doing backups
+2. GlitchTip running
+3. OpenObserve running in DaemonSet collecting logs
+4. Secrets managed properly somewhere
+5. Tailscale operating on some nodes
+6. Pulling from GHCR or similar and auto restarts
 
-As well as some telemetry or similar
+But everything has to start somewhere!
+
+
+# Setup
+get [k3s](https://docs.k3s.io/) and [helm](https://helm.sh/docs/intro/install/)
